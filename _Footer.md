@@ -1,0 +1,1 @@
+&copy; 2020 Qson Labs, LLC
