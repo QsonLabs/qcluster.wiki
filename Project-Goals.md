@@ -14,6 +14,7 @@ This page is intended to outline the goals of QCluster. These goals should be co
 * Multi-service (distinct) clustering
 * Protocol Driven 
 * Implement leader election among nodes (using raft protocol?)
+* Provide metrics and telemetry out of the box
 
 ## Should not ...
 
